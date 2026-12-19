@@ -72,6 +72,7 @@ function renderAvatar(t){
 }
 
 let demoStart=null, demoLook=false;
+window.addEventListener('DOMContentLoaded',()=>{
 $('#demo').onclick=()=>{
  if(!layers.length){$('#demoNote').textContent='正在加载角色，请稍后预览';return;}
  demoStart=performance.now();demoLook=false;
@@ -100,3 +101,4 @@ $('#readiness').onclick=async()=>{
  }catch{checks.push('输出页无法访问，请检查本机服务');}
  $('#checks').textContent=checks.join('\n');
 };
+});
