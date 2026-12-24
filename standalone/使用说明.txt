@@ -1,0 +1,2 @@
+解压到可写目录，双击对应系统的 Start 文件。保持启动窗口开启。首次使用摄像头时允许浏览器访问。控制台默认 http://127.0.0.1:18767/ ，OBS 浏览器源追加 ?obs=1。
+默认角色是柯南。导入其他 Quick VTuber 工程时，将工程中的 avatar.js 和 assets-rebuilt 文件夹复制到启动器旁的 character 文件夹，重新启动。移走 character 文件夹即可恢复默认角色。
