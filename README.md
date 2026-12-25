@@ -4,7 +4,7 @@
 
 ## 下载直播工具
 
-[Windows x64](https://github.com/soupseven/quick_vtuber/releases/download/v0.2.0/Quick-VTuber-Windows-x64.zip) · [Mac Apple 芯片](https://github.com/soupseven/quick_vtuber/releases/download/v0.2.0/Quick-VTuber-Mac-arm64.zip) · [Mac Intel](https://github.com/soupseven/quick_vtuber/releases/download/v0.2.0/Quick-VTuber-Mac-x64.zip)
+[Windows x64](https://github.com/helloone-lab/quick_vtuber/releases/download/v0.2.0/Quick-VTuber-Windows-x64.zip) · [Mac Apple 芯片](https://github.com/helloone-lab/quick_vtuber/releases/download/v0.2.0/Quick-VTuber-Mac-arm64.zip) · [Mac Intel](https://github.com/helloone-lab/quick_vtuber/releases/download/v0.2.0/Quick-VTuber-Mac-x64.zip)
 
 解压后双击 Start-Windows.cmd 或 Start-Mac.command。试用包内置运行环境、面捕模型与柯南演示角色，无需 Codex 账号。打开本机控制台后开启面捕，在 OBS 添加浏览器来源并填入控制台提供的地址。Mac 两种架构已打包，尚待真机验证。
 
@@ -17,7 +17,7 @@
 把本仓库克隆到 Codex 的技能目录。打开一个新会话，附上自己的角色图，输入「用 web-avatar-studio 把这张图做成能直播的数字人，给我预览和 OBS 地址」。
 
 ```sh
-git clone https://github.com/soupseven/quick_vtuber.git ~/.codex/skills/web-avatar-studio
+git clone https://github.com/helloone-lab/quick_vtuber.git ~/.codex/skills/web-avatar-studio
 ```
 
 制作工程需要 Python 3.9+、Node.js 18+ 和支持生成图片的 Codex 环境。首次生成需要联网下载面捕模型。
