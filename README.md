@@ -1,6 +1,28 @@
 # Quick VTuber
 
-把一张角色图做成能在浏览器中面捕、在 OBS 中叠加到直播上的虚拟主播。
+**一张角色图，一个摄像头，就能开启自己的虚拟主播体验。**
+
+Turn a character illustration into a browser-based, face-tracked virtual avatar ready for OBS streaming.
+
+[下载测试版 / Releases](https://github.com/helloone-lab/quick_vtuber/releases/tag/v0.2.0) · [角色制作](#用-skill-制作角色) · [直播设置](references/live.md)
+
+## 它能做什么？
+
+- **角色制作**：使用 Codex Skill 将角色图拆分并构建为可交互的浏览器角色。
+- **实时面捕**：通过摄像头驱动眨眼、开口和视线等角色动作。
+- **OBS 直播集成**：以浏览器来源叠加到直播画面。
+- **本地运行**：试用包包含运行环境与面捕模型，使用时无需 Codex 账号。
+
+```mermaid
+flowchart LR
+    A[角色图] --> B[角色制作]
+    B --> C[浏览器角色]
+    D[摄像头] --> E[面部追踪]
+    E --> C
+    C --> F[OBS 直播]
+```
+
+Windows x64 已提供测试版；macOS Apple 芯片与 Intel 版本已打包，仍待真机验证。
 
 ## 下载直播工具
 
@@ -11,8 +33,6 @@
 导入其他角色时，把该工程的 avatar.js 和 assets-rebuilt 放到启动器旁的 character 文件夹，再重新启动。演示角色以用户提供的《名侦探柯南》角色图为参考，角色权利归原权利人。
 
 ## 用 Skill 制作角色
-
-
 
 把本仓库克隆到 Codex 的技能目录。打开一个新会话，附上自己的角色图，输入「用 web-avatar-studio 把这张图做成能直播的数字人，给我预览和 OBS 地址」。
 
